@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Block Blast</title>
+  <meta name="description" content="Clone Block Blast dengan HTML, CSS, dan JavaScript murni." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="stat">
+        <span class="label">BEST</span>
+        <strong id="best-score">0</strong>
+      </div>
+      <div class="score-wrap">
+        <span class="label">SCORE</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="actions">
+        <button id="sound-btn" class="icon-btn" title="Suara" aria-label="Toggle suara">🔊</button>
+        <button id="restart-btn" class="icon-btn" title="Ulangi" aria-label="Restart">↻</button>
+      </div>
+    </header>
+
+    <main class="game">
+      <div class="board-wrap">
+        <div id="board" class="board" aria-label="Papan permainan 8x8"></div>
+      </div>
+      <div id="tray" class="tray" aria-label="Slot balok"></div>
+    </main>
+  </div>
+
+  <div id="combo-popup" class="combo-popup" aria-live="polite"></div>
+
+  <div id="gameover" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="crown">👑</div>
+      <h2>Game Over</h2>
+      <p class="modal-sub">Skor kamu</p>
+      <div id="final-score" class="final-score">0</div>
+      <p id="final-best" class="modal-best">Best: 0</p>
+      <button id="play-again" class="primary-btn">Main Lagi</button>
+    </div>
+  </div>
+
+  <div id="drag-layer" class="drag-layer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
